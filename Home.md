@@ -1,0 +1,11 @@
+lista de specs:
+Crear calendari
+Crear enllaç a dia
+Detallar el dia
+Crear interficie de login
+Crear base de dades mongo amb els login
+Autenticació de login
+
+GITHUB REPOSITORIES: 
+https://github.com/imac1080/AppCordovaRoot
+https://github.com/imac1080/ApiRoot
