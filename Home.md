@@ -14,3 +14,4 @@ https://github.com/imac1080/JavaAppAdminRooot
 Fotos dels wireframes:
 ![image](https://i.imgur.com/usc95zf.jpg)
 ![image](https://i.imgur.com/Aq4Cgkw.jpg)
+![image](https://i.imgur.com/rgjGbLd.jpg)
