@@ -1,5 +1,5 @@
-Lista de specs:
-Usuarios:
+Lista de specs
+**Usuarios**
 
 - Crear calendari
 - Crear enllaç a dia
@@ -8,7 +8,7 @@ Usuarios:
 - Crear base de dades mongo amb els login
 - Autenticació de login 
 
-Desktop - Administrador.
+Desktop - Administrador
 
 - Crear interfaz grafica login y que acceda a la pagina principal al logarse. → Login
 - Que valide los datos introducidos con el servidor. → Validacion
