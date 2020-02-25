@@ -23,7 +23,7 @@
 - Crear calendario para los eventos.
 
 
-### **Servidor WEB (nodejs)**
+### **Servidor WEB - Nodejs**
 - Creación proyecto nodejs local.
 - Creacion cuenta heroku (https://signup.heroku.com/dc).
 - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
