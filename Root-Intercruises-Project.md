@@ -1,3 +1,5 @@
+# **Introducción al projecto**
+
 # **Backlog**
 
 ### **Usuarios**
@@ -24,7 +26,7 @@
 - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
 - Subir proyecto local a heroku y probar que funcione.
 
-**# Diagrama de desplegamiento de sistema**
+# **Diagrama de desplegamiento de sistema**
 
 # **Repositorios Github**
 https://github.com/imac1080/AppCordovaRoot
