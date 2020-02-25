@@ -38,6 +38,12 @@ https://github.com/imac1080/ApiRoot
 
 https://github.com/imac1080/JavaAppAdminRooot
 
+# **Mongodb example database**
+{
+ nombre:"Pepe",
+ edad:29,
+ idiomas: ["castellano", "inglés", "francés"]
+}
 # **Wireframes**
 ![image](https://i.imgur.com/usc95zf.jpg)
 ![image](https://i.imgur.com/Aq4Cgkw.jpg)
