@@ -5,12 +5,13 @@
 # **Backlog**
 
 ### **Usuarios**
-- Crear calendari
-- Crear enllaç a dia
-- Detallar el dia
-- Crear interficie de login
-- Crear base de dades mongo amb els login
-- Autenticació de login 
+- Crear calendari.
+- Crear enllaç a dia.
+- Detallar el dia.
+- Crear interficie de login.
+- Crear base de dades mongo amb els login.
+- Autenticació de login.
+- Ver datos del usuario.
 
 ### **Desktop - Administrador**
 - Crear interfaz gráfica login y que acceda a la página principal al logarse. → Login
