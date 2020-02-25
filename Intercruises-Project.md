@@ -13,7 +13,8 @@ _**Lista de specs**_
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear internal frame en la página principal con cada elemento que hay en el menú tab si es necesario.
--- Crear internal frame de Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios.
+. Crear internal frames para  cada una de los secciones dentro del Menutab Usuarios: Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios, etc...
+. Crearinternal frames para cada una de las secciones dentro del Menutab Eventos: Crear evento, listar eventos, modificar eventos, eliminar eventos, etc...
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
 - Crear calendario.
 
