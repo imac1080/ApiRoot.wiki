@@ -15,14 +15,14 @@
 - Crear internal frames para  cada una de los secciones dentro del Menutab Usuarios: Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios, etc...
 - Crear internal frames para cada una de las secciones dentro del Menutab Eventos: Crear evento, listar eventos, modificar eventos, eliminar eventos, etc...
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
-- Crear calendario.
+- Crear calendario para los eventos.
 
 
 ### **Servidor WEB (nodejs)**
-- Creación proyecto nodejs local
-- Creacion cuenta heroku (https://signup.heroku.com/dc)
-- Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
-- Subir proyecto local a heroku y probar que funcione
+- Creación proyecto nodejs local.
+- Creacion cuenta heroku (https://signup.heroku.com/dc).
+- Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
+- Subir proyecto local a heroku y probar que funcione.
 
 
 # **Repositorios Github**
