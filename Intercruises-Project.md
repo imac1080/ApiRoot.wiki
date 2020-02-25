@@ -12,7 +12,6 @@
 - Crear interfaz gráfica login y que acceda a la página principal al logarse. → Login
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
-- Crear internal frame en la página principal con cada elemento que hay en el menú tab si es necesario.
 - Crear internal frames para  cada una de los secciones dentro del Menutab Usuarios: Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios, etc...
 - Crear internal frames para cada una de las secciones dentro del Menutab Eventos: Crear evento, listar eventos, modificar eventos, eliminar eventos, etc...
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
@@ -24,14 +23,6 @@
 - Creacion cuenta heroku (https://signup.heroku.com/dc)
 - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
 - Subir proyecto local a heroku y probar que funcione
-
-
-
-
-
-
-
-
 
 
 GITHUB REPOSITORIES: 
