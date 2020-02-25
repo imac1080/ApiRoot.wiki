@@ -8,7 +8,7 @@
 - Crear base de dades mongo amb els login
 - Autenticació de login 
 
-**Desktop - Administrador**
+**## Desktop - Administrador**
 - Crear interfaz gráfica login y que acceda a la página principal al logarse. → Login
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
@@ -30,7 +30,7 @@ https://github.com/imac1080/AppCordovaRoot
 https://github.com/imac1080/ApiRoot
 https://github.com/imac1080/JavaAppAdminRooot
 
-Fotos dels wireframes:
+# **Fotos dels wireframes**
 ![image](https://i.imgur.com/usc95zf.jpg)
 ![image](https://i.imgur.com/Aq4Cgkw.jpg)
 ![image](https://i.imgur.com/rgjGbLd.jpg)
