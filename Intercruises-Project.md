@@ -25,6 +25,12 @@ _**Lista de specs**_
 
 
 
+
+
+
+
+
+
 GITHUB REPOSITORIES: 
 https://github.com/imac1080/AppCordovaRoot
 https://github.com/imac1080/ApiRoot
