@@ -1,5 +1,5 @@
 Lista de specs:
-Usuarios:
+_Usuarios:_
 
 - Crear calendari
 - Crear enllaç a dia
