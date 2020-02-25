@@ -9,10 +9,12 @@ _**Lista de specs**_
 - Autenticació de login 
 
 **Desktop - Administrador**
-- Crear interfaz grafica login y que acceda a la pagina principal al logarse. → Login
-- Que valide los datos introducidos con el servidor. → Validacion
-- Crear interfaz grafica con Menutab (Usuarios, eventos) → Página principal
+- Crear interfaz gráfica login y que acceda a la página principal al logarse. → Login
+- Que valide los datos introducidos con el servidor. → Validación
+- Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear internal frame en la página principal con cada elemento que hay en el menú tab si es necesario.
+-- Crear internal frame de Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios.
+- Buscar documentación sobre como compartir la ubicación en tiempo real.
 - Crear calendario.
 
 
