@@ -1,6 +1,6 @@
 # **Introducción al projecto**
-- Buscamos crear una serie de medios para conseguir  una mayor eficiencia haciendo un menor esfuerzo por parte de los trabajdores de la empresa de Intercruises.
-- El objetivo es centralizar todos los datos de los trabajadores en una base de datos que estara controlada por uno o varios administradores, para ello usaremos una aplicacion desktop, un servidor y una API.
+- Buscamos crear una serie de medios para conseguir una mayor eficiencia haciendo un menor esfuerzo por parte de los trabajadores de la empresa de Intercruises.
+- El objetivo es centralizar todos los datos de los trabajadores en una base de datos que estara controlada por uno o varios administradores, para ello usaremos una aplicación desktop, un servidor y una API.
 - Se controlara esto mediante un sistema de usuarios y privilegios otorgados dependiendo de la función que tengan en la empresa.
 # **Backlog**
 
