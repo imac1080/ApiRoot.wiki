@@ -4,7 +4,7 @@ Crear enllaç a dia
 Detallar el dia
 Crear interficie de login
 Crear base de dades mongo amb els login
-Autenticació de login
+Autenticació de login 1
 
 GITHUB REPOSITORIES: 
 https://github.com/imac1080/AppCordovaRoot
