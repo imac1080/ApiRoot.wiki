@@ -4,7 +4,7 @@
 - Se controlara esto mediante un sistema de usuarios y privilegios otorgados dependiendo de la función que tengan en la empresa.
 # **Backlog**
 
-### **Usuarios**
+### **Usuarios - App móvil**
 - Crear calendari.
 - Crear enllaç a dia.
 - Detallar el dia.
