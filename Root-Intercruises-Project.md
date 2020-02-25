@@ -5,7 +5,7 @@
 # **Backlog**
 
 ### **Usuarios - App móvil**
-- Crear calendari.
+- Crear view calendari.
 - Crear enllaç a dia.
 - Detallar el dia.
 - Crear interficie de login.
@@ -39,7 +39,7 @@ https://github.com/imac1080/ApiRoot
 https://github.com/imac1080/JavaAppAdminRooot
 
 # **Mongodb example database**
-![image](https://i.gyazo.com/dfd7e327b04ec432ccb5d3a1a597b609.png)
+![image](https://i.gyazo.com/0fd03bf4216c09f93d2409867826ba03.png)
 
 # **Wireframes**
 ![image](https://i.imgur.com/usc95zf.jpg)
