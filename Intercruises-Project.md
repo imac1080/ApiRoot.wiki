@@ -1,6 +1,6 @@
 # **Lista de specs**
 
-**Usuarios**
+### **Usuarios**
 - Crear calendari
 - Crear enllaç a dia
 - Detallar el dia
@@ -18,7 +18,7 @@
 - Crear calendario.
 
 
-**Servidor WEB (nodejs)**
+### **Servidor WEB (nodejs)**
 - Creación proyecto nodejs local
 - Creacion cuenta heroku (https://signup.heroku.com/dc)
 - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
