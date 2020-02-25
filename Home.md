@@ -1,10 +1,30 @@
-lista de specs:
-Crear calendari
-Crear enllaç a dia
-Detallar el dia
-Crear interficie de login
-Crear base de dades mongo amb els login
-Autenticació de login 1
+Lista de specs:
+Usuarios:
+
+- Crear calendari
+- Crear enllaç a dia
+- Detallar el dia
+- Crear interficie de login
+- Crear base de dades mongo amb els login
+- Autenticació de login 
+
+Desktop - Administrador.
+
+- Crear interfaz grafica login y que acceda a la pagina principal al logarse. → Login
+- Que valide los datos introducidos con el servidor. → Validacion
+- Crear interfaz grafica con Menutab (Usuarios, eventos) → Página principal
+- Crear internal frame en la página principal con cada elemento que hay en el menú tab si es necesario.
+- Crear calendario.
+
+
+Servidor WEB (nodejs)
+- Creación proyecto nodejs local
+- Creacion cuenta heroku (https://signup.heroku.com/dc)
+- Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
+- Subir proyecto local a heroku y probar que funcione
+
+
+
 
 GITHUB REPOSITORIES: 
 https://github.com/imac1080/AppCordovaRoot
