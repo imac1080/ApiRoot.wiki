@@ -27,7 +27,7 @@
 - Subir proyecto local a heroku y probar que funcione.
 
 # **Diagrama de desplegamiento de sistema**
-
+![image](https://i.imgur.com/0Bfmbln.png)
 # **Repositorios Github**
 https://github.com/imac1080/AppCordovaRoot
 
