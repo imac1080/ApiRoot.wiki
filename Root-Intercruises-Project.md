@@ -39,10 +39,7 @@ https://github.com/imac1080/ApiRoot
 https://github.com/imac1080/JavaAppAdminRooot
 
 # **Mongodb example database**
-Usuario:
-![image](https://i.gyazo.com/c82da75a8b35339aaf92414c97545e59.png)
-Evento:
-![image](https://i.gyazo.com/9ce26c128987ef96c8a377d4c9ecfb8e.png)
+![image](https://i.gyazo.com/dfd7e327b04ec432ccb5d3a1a597b609.png)
 
 # **Wireframes**
 ![image](https://i.imgur.com/usc95zf.jpg)
