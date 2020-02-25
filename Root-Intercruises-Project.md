@@ -39,7 +39,7 @@ https://github.com/imac1080/ApiRoot
 https://github.com/imac1080/JavaAppAdminRooot
 
 # **Mongodb example database**
-![image](https://i.gyazo.com/0fd03bf4216c09f93d2409867826ba03.png)
+![image](https://i.gyazo.com/a1cfa5b5be0955037dc35d0397ba5b2f.png)
 
 # **Wireframes**
 ![image](https://i.imgur.com/usc95zf.jpg)
