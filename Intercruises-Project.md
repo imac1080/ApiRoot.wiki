@@ -1,6 +1,6 @@
-Lista de specs
-**Usuarios**
+_**Lista de specs**_
 
+**Usuarios**
 - Crear calendari
 - Crear enllaç a dia
 - Detallar el dia
@@ -8,8 +8,7 @@ Lista de specs
 - Crear base de dades mongo amb els login
 - Autenticació de login 
 
-Desktop - Administrador
-
+**Desktop - Administrador**
 - Crear interfaz grafica login y que acceda a la pagina principal al logarse. → Login
 - Que valide los datos introducidos con el servidor. → Validacion
 - Crear interfaz grafica con Menutab (Usuarios, eventos) → Página principal
@@ -17,7 +16,7 @@ Desktop - Administrador
 - Crear calendario.
 
 
-Servidor WEB (nodejs)
+**Servidor WEB (nodejs)**
 - Creación proyecto nodejs local
 - Creacion cuenta heroku (https://signup.heroku.com/dc)
 - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
