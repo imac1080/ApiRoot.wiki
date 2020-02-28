@@ -47,5 +47,4 @@ https://github.com/imac1080/JavaAppAdminRooot
 ![image](https://i.imgur.com/rgjGbLd.jpg)
 
 # **API**
-![image](https://imgur.com/a/lMPtsFa)
-
+![api](https://imgur.com/a/lMPtsFa)
