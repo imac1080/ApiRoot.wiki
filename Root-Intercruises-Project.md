@@ -17,9 +17,17 @@
 - Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. → Login
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
-- Crear panels para  cada una de los secciones dentro del Menutab Usuarios: Crear usuarios, listar usuarios, modificar usuarios, eliminar usuarios, etc...
+- Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
+ . Crear usuarios:
+ . Listar Usuarios:
+ . Modificar usuarios:
+ . Elminiar usuarios:
 - Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
-- Crear panels para cada una de las secciones dentro del Menutab Eventos: Crear evento, listar eventos, modificar eventos, eliminar eventos, etc...
+- Crear panels para cada una de las secciones dentro del Menutab Eventos 
+ . Crear evento: 
+ . Listar eventos: 
+ . Modificar eventos:
+ . Eliminar eventos:
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
 - Crear calendario para los eventos. 
 
