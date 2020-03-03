@@ -27,10 +27,10 @@
 
  . Elminiar usuarios: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios).
 
-- Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
-- Crear panels para cada una de las secciones dentro del Menutab Eventos 
+-*  Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
+* - Crear panels para cada una de las secciones dentro del Menutab Eventos 
 
- . Crear evento: Panel en el que podras poner la informacion de un evento y crearlo, en este tendras que poner el dia, la hora, la cantidad de gente que manejaran, el tipo de servicio, el idioma de los visitantes y la duracion aproximada de la tarea.
+*  . Crear evento: Panel en el que podras poner la informacion de un evento y crearlo, en este tendras que poner el dia, la hora, la cantidad de gente que manejaran, el tipo de servicio, el idioma de los visitantes y la duracion aproximada de la tarea.
 
  . Listar eventos: Sera un calendario en el cual el administrador tendra que clicar un dia para ver los eventos de ese dia.
 
