@@ -18,9 +18,13 @@
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
- # . Crear usuarios:
+
+ . Crear usuarios:
+
  . Listar Usuarios:
+
  . Modificar usuarios:
+
  . Elminiar usuarios:
 - Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
 - Crear panels para cada una de las secciones dentro del Menutab Eventos 
