@@ -28,10 +28,15 @@
  . Elminiar usuarios:
 - Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
 - Crear panels para cada una de las secciones dentro del Menutab Eventos 
+
  . Crear evento: 
+
  . Listar eventos: 
+
  . Modificar eventos:
+
  . Eliminar eventos:
+
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
 - Crear calendario para los eventos. 
 
