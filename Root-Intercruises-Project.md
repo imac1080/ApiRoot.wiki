@@ -19,7 +19,7 @@
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
 
- - Crear usuarios:
+ --- Crear usuarios:
 
  . Listar Usuarios:
 
