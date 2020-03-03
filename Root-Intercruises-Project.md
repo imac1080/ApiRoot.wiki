@@ -18,7 +18,7 @@
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
- . Crear usuarios:
+ # . Crear usuarios:
  . Listar Usuarios:
  . Modificar usuarios:
  . Elminiar usuarios:
