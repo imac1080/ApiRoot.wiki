@@ -14,28 +14,31 @@
 - Ver datos del usuario.
 
 ### **Desktop - Administrador**
-- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. → Login
+- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login
 - Que valide los datos introducidos con el servidor. → Validación
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
 - Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
 
- --- Crear usuarios:
+ . Crear usuarios: Panel para introducir la informacion del nuevo empleado. Nombre, apellidos, e-mail, telf., direccion, empleo, idiomas.
 
- . Listar Usuarios:
+ . Listar Usuarios: Lista con todos los usuarios y con sus diferentes estados dependendiendo si estan trabajando no.
 
- . Modificar usuarios:
+ . Modificar usuarios: Panel similar al de creacion de usuarios pero para modificar los datos.
 
- . Elminiar usuarios:
+ . Elminiar usuarios: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios).
+
 - Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
 - Crear panels para cada una de las secciones dentro del Menutab Eventos 
 
- . Crear evento: 
+ . Crear evento: Panel en el que podras poner la informacion de un evento y crearlo, en este tendras que poner el dia, la hora, la cantidad de gente que manejaran, el tipo de servicio, el idioma de los visitantes y la duracion aproximada de la tarea.
 
- . Listar eventos: 
+ . Listar eventos: Sera un calendario en el cual el administrador tendra que clicar un dia para ver los eventos de ese dia.
 
- . Modificar eventos:
+ . Boton modificar eventos: Cuando el administrador seleccione un dia apareceran los eventos, al clickar un evento en particular aparecera los datos del evento y abajo un boton de modificacion.
 
- . Eliminar eventos:
+ . Modificar eventos: Aparecera un panel similar al de creacion de eventos para modificar estos. Ademas habran 2 botones, uno para guardar las modificaciones y otro para cancelar los cambios.
+
+ . Eliminar eventos: Al ver los eventos cuando clicke un dia del calendario, aparecera un icono para borrar el evento al lado de cada uno de estos.
 
 - Buscar documentación sobre como compartir la ubicación en tiempo real.
 - Crear calendario para los eventos. 
