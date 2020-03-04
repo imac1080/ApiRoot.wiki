@@ -27,27 +27,27 @@
 
 **Elminiar usuarios**: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios y pedira confirmacion para realizar la accion). - 2h
 
--  Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
-- Crear panels para cada una de las secciones dentro del Menutab Eventos 
+-  Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no). - 4h
+- Crear panels para cada una de las secciones dentro del Menutab Eventos. - 2h
 
- **Crear evento**: Panel en el que podras poner la informacion de un evento y crearlo, en este tendras que poner el dia, la hora, la cantidad de gente que manejaran, el tipo de servicio, el idioma de los visitantes y la duracion aproximada de la tarea.
+ **Crear evento**: Panel en el que podras poner la informacion de un evento y crearlo, en este tendras que poner el dia, la hora, la cantidad de gente que manejaran, el tipo de servicio, el idioma de los visitantes y la duracion aproximada de la tarea. - 4h
 
- **Listar eventos**: Sera un calendario en el cual el administrador tendra que clicar un dia para ver los eventos de ese dia.
+ **Listar eventos**: Sera un calendario en el cual el administrador tendra que clicar un dia para ver los eventos de ese dia. - 5h
 
- **Boton modificar eventos**: Cuando el administrador seleccione un dia apareceran los eventos, al clickar un evento en particular aparecera los datos del evento y abajo un boton de modificacion.
+ **Boton modificar eventos**: Cuando el administrador seleccione un dia apareceran los eventos, al clickar un evento en particular aparecera los datos del evento y abajo un boton de modificacion. - 1h
 
- **Modificar eventos**: Aparecera un panel similar al de creacion de eventos para modificar estos. Ademas habran 2 botones, uno para guardar las modificaciones y otro para cancelar los cambios.
+ **Modificar eventos**: Aparecera un panel similar al de creacion de eventos para modificar estos. Ademas habran 2 botones, uno para guardar las modificaciones y otro para cancelar los cambios. - 1h
 
- **Eliminar eventos**: Al ver los eventos cuando clicke un dia del calendario, aparecera un icono para borrar el evento al lado de cada uno de estos.
+ **Eliminar eventos**: Al ver los eventos cuando clicke un dia del calendario, aparecera un icono para borrar el evento al lado de cada uno de estos. - 2h
 
-- Buscar documentación sobre como compartir la ubicación en tiempo real.
-- Crear calendario para los eventos. 
+- Buscar documentación sobre como compartir la ubicación en tiempo real. - 3h
+- Crear calendario para los eventos. - 8h
 
 ### **Servidor WEB - Nodejs**
-1h - Creación proyecto nodejs local.
-1h - Creacion cuenta heroku (https://signup.heroku.com/dc).
-1h - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
-1h - Subir proyecto local a heroku y probar que funcione.
+Creación proyecto nodejs local. - 1h
+Creacion cuenta heroku (https://signup.heroku.com/dc). - 1h
+Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up). - 1h
+Subir proyecto local a heroku y probar que funcione. - 1h
 
 # **Diagrama de desplegamiento de sistema**
 ![image](https://i.imgur.com/0Bfmbln.png)
