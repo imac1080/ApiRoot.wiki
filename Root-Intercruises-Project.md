@@ -5,27 +5,27 @@
 # **Backlog**
 
 ### **Usuarios - App móvil**
-- Crear view calendari.
-- Crear enllaç a dia.
-- Detallar el dia.
-- Crear interficie de login.
-- Crear base de dades mongo amb els login.
-- Autenticació de login.
-- Ver datos del usuario.
+6h- Crear view calendari.
+1h - Crear enllaç a dia.
+5h - Detallar el dia.
+4h - Crear interficie de login.
+8h - Crear base de dades mongo amb els login.
+4h - Autenticació de login.
+4h - Configuracion del usuario.
 
 ### **Desktop - Administrador**
-- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login
-- Que valide los datos introducidos con el servidor. → Validación
-- Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
-- Crear panels para  cada una de los secciones dentro del Menutab Usuarios.
+3h- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login
+3h- Que valide los datos introducidos con el servidor y buscar informacion de como hacerlo. → Validación
+2h - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
+1h - Crear panels para  cada una de los secciones dentro del Menutab Usuarios sin diseño interno.
 
- **Crear usuarios**: Panel para introducir la informacion del nuevo empleado. Nombre, apellidos, e-mail, telf., direccion, empleo, idiomas.
+3h **Crear usuarios**: Panel para introducir la informacion del nuevo empleado. Nombre, apellidos, e-mail, telf., direccion, empleo, idiomas.
 
- **Listar Usuarios**: Lista con todos los usuarios y con sus diferentes estados dependendiendo si estan trabajando no.
+1h **Listar Usuarios**: Lista con todos los usuarios y con sus diferentes estados dependendiendo si estan trabajando no.
 
-**Modificar usuarios**: Panel similar al de creacion de usuarios pero para modificar los datos.
+1h **Modificar usuarios**: Panel similar al de creacion de usuarios pero para modificar los datos.
 
- **Elminiar usuarios**: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios).
+2h **Elminiar usuarios**: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios y pedira confirmacion para realizar la accion).
 
 -  Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
 - Crear panels para cada una de las secciones dentro del Menutab Eventos 
@@ -44,10 +44,10 @@
 - Crear calendario para los eventos. 
 
 ### **Servidor WEB - Nodejs**
-- Creación proyecto nodejs local.
-- Creacion cuenta heroku (https://signup.heroku.com/dc).
-- Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
-- Subir proyecto local a heroku y probar que funcione.
+1h - Creación proyecto nodejs local.
+1h - Creacion cuenta heroku (https://signup.heroku.com/dc).
+1h - Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up).
+1h - Subir proyecto local a heroku y probar que funcione.
 
 # **Diagrama de desplegamiento de sistema**
 ![image](https://i.imgur.com/0Bfmbln.png)
