@@ -5,13 +5,13 @@
 # **Backlog**
 
 ### **Usuarios - App móvil**
-6h- Crear view calendari.
-1h - Crear enllaç a dia.
-5h - Detallar el dia.
-4h - Crear interficie de login.
-8h - Crear base de dades mongo amb els login.
-4h - Autenticació de login.
-4h - Configuracion del usuario.
+- Crear view calendari. 6h
+- Crear enllaç a dia. 1h
+- Detallar el dia. 5h
+- Crear interficie de login. 4h
+- Crear base de dades mongo amb els login. 8h
+- Autenticació de login. 4h
+- Configuracion del usuario. 4h
 
 ### **Desktop - Administrador**
 3h- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login
