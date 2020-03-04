@@ -44,10 +44,10 @@
 - Crear calendario para los eventos. - 8h
 
 ### **Servidor WEB - Nodejs**
-Creación proyecto nodejs local. - 1h
-Creacion cuenta heroku (https://signup.heroku.com/dc). - 1h
-Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up). - 1h
-Subir proyecto local a heroku y probar que funcione. - 1h
+- Creación proyecto nodejs local. - 1h
+- Creacion cuenta heroku (https://signup.heroku.com/dc). - 1h
+- Descargar heroku (https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up). - 1h
+- Subir proyecto local a heroku y probar que funcione. - 1h
 
 # **Diagrama de desplegamiento de sistema**
 ![image](https://i.imgur.com/0Bfmbln.png)
