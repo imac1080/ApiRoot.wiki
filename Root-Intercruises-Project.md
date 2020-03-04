@@ -14,18 +14,18 @@
 - Configuracion del usuario. 4h
 
 ### **Desktop - Administrador**
-3h- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login
-3h- Que valide los datos introducidos con el servidor y buscar informacion de como hacerlo. → Validación
-2h - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal
-1h - Crear panels para  cada una de los secciones dentro del Menutab Usuarios sin diseño interno.
+- Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso  de login incorrecto, siempre saldra que el login es erroneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login - 3h
+- Que valide los datos introducidos con el servidor y buscar informacion de como hacerlo. → Validación - 3h
+- Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal - 2h
+- Crear panels para  cada una de los secciones dentro del Menutab Usuarios sin diseño interno. - 1h
 
-3h **Crear usuarios**: Panel para introducir la informacion del nuevo empleado. Nombre, apellidos, e-mail, telf., direccion, empleo, idiomas.
+**Crear usuarios**: Panel para introducir la informacion del nuevo empleado. Nombre, apellidos, e-mail, telf., direccion, empleo, idiomas. - 3h
 
-1h **Listar Usuarios**: Lista con todos los usuarios y con sus diferentes estados dependendiendo si estan trabajando no.
+**Listar Usuarios**: Lista con todos los usuarios y con sus diferentes estados dependendiendo si estan trabajando o no. - 1h
 
-1h **Modificar usuarios**: Panel similar al de creacion de usuarios pero para modificar los datos.
+**Modificar usuarios**: Panel similar al de creacion de usuarios pero para modificar los datos. - 1h
 
-2h **Elminiar usuarios**: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios y pedira confirmacion para realizar la accion).
+**Elminiar usuarios**: Icono al lado del usuario para borrar a este (este icono se vera al listar usuarios y pedira confirmacion para realizar la accion). - 2h
 
 -  Cuando le das a listar usuarios, aparezca una lista con el nombre de todos los trabajadores (crear booleano al lado para saber si ese trabajador esta trabajando o no).
 - Crear panels para cada una de las secciones dentro del Menutab Eventos 
