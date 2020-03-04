@@ -76,7 +76,8 @@ https://github.com/imac1080/JavaAppAdminRooot
 - Crear view calendar. 6h
 - Crear enllaç a dia. 1h
 - Detallar el dia. 5h
-### **Usuarios - App móvil**
+
+### **Usuarios - App móvil - Sergio Pujol**
 - Crear interfaz gráfica login (nombre de usuario y contraseña) y que acceda a la página principal al logarse. En caso de login incorrecto, siempre saldrá que el login es erróneo sin especificar si es la contraseña o el usuario para evitar posibles hackeos. → Login - 3h
 - Que valide los datos introducidos con el servidor y buscar informacion de como hacerlo. → Validación - 3h
 - Crear interfaz gráfica con Menutab (Usuarios, eventos) → Página principal - 2h
