@@ -13,7 +13,7 @@
 - Crear panels para cada una de los secciones dentro del Menutab Usuarios sin diseño interno. - 1h
 - Crear usuarios: Panel para introducir la información del nuevo empleado. Nombre, apellidos, email, teléfono, dirección, empleo, idiomas. - 3h
 - Listar Usuarios: Lista con todos los usuarios y con sus diferentes estados dependendiendo si están trabajando o no. - 2h
-Modificar usuarios: Panel similar al de creación de usuarios pero para modificar los datos. - 2h
+- Modificar usuarios: Panel similar al de creación de usuarios pero para modificar los datos. - 2h
  
 ### **Servidor WEB - Nodejs - Javier Linde**
 - Creación proyecto nodejs local. - 1h
