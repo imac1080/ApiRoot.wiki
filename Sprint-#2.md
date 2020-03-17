@@ -1,6 +1,9 @@
 # **Backlog Sprint #2**
 
 ### **Usuarios - App móvil -  Daniel Vaquer**
+- $Post $Get. -8h
+- Rediseñar la interfaz. - 4h
+- Conexion mongo. - 2h
 
 ### **Desktop- Administrador - Sergio Pujol**
 - Rediseñar la interfaz. - 4h
