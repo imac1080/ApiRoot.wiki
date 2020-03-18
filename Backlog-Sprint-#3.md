@@ -6,6 +6,6 @@
 - Agafar events amb curl 4h
 - Organizar cada event amb el dia exacte 5h
 
-### **Usuarios - App desktop - Sergio Pujol**
+### **Desktop- Administrador - Sergio Pujol**
 
 ### **Servidor WEB - Nodejs - Javier Linde**
