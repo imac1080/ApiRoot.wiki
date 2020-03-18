@@ -12,3 +12,6 @@
 - Crear y acabar todos los apartados de eventos con nuevo diseño. 5h
 
 ### **Servidor WEB - Nodejs - Javier Linde**
+- Creacion schema events mongoose y hacer conexion con atlas 2h
+- cCreacion post /events para creacion de eventos 3h 
+- Creacion de metodos para filtrar eventos /users/me/eventos 4h
