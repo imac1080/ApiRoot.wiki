@@ -7,5 +7,8 @@
 - Organizar cada event amb el dia exacte 5h
 
 ### **Desktop- Administrador - Sergio Pujol**
+- Acabar conexion con heroku - 3h
+- Acabar todos los apartados de usuarios con el nuevo diseño. - 3h
+- Crear y acabar todos los apartados de eventos con nuevo diseño. 5h
 
 ### **Servidor WEB - Nodejs - Javier Linde**
