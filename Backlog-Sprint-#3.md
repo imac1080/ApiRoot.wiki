@@ -15,4 +15,4 @@
 - Creacion schema events mongoose y hacer conexion con atlas 2h
 - cCreacion post /events para creacion de eventos 3h 
 - Creacion de routers de eventos para filtrar por diferentes parametros 3h
-- Creacion de metodos para filtrar eventos /users/me/eventos 4h
+- Creacion de metodos para filtrar eventos por las preferencias de cada user como su idioma 4h
