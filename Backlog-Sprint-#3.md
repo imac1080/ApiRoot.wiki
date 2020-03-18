@@ -9,7 +9,8 @@
 ### **Desktop- Administrador - Sergio Pujol**
 - Acabar conexion con heroku - 3h
 - Acabar todos los apartados de usuarios con el nuevo diseño. - 3h
-- Crear y acabar todos los apartados de eventos con nuevo diseño. 5h
+- Crear 2 apartados de la seccion de eventoss. - 2h
+- Implementar sidebar menu. - 3h
 
 ### **Servidor WEB - Nodejs - Javier Linde**
 - Creacion schema events mongoose y hacer conexion con atlas 2h
