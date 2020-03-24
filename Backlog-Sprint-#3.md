@@ -1,10 +1,10 @@
 # **Backlog Sprint #3**
 
 ### **Usuarios - App móvil -  Daniel Vaquer**
-- Conectar amb heroku utlizant el curl 8h
-- Verificar usuaris 5h
-- Agafar events amb curl 4h
-- Organizar cada event amb el dia exacte 5h
+- Conectar amb heroku utlizant el get post 3h
+- Verificar usuaris 3h
+- Agafar events amb get post 3h
+- Organizar cada event amb el dia exacte del calendari 3h
 
 ### **Desktop- Administrador - Sergio Pujol**
 - Acabar conexion con heroku - 3h
